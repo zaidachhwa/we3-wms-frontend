@@ -4,9 +4,9 @@
   "description": "WE3 Supply Chain Solutions - 3PL Warehouse Management System Frontend",
   "private": true,
   "scripts": {
-    "dev": "next dev -p 3000",
+    "dev": "next dev",
     "build": "next build",
-    "start": "next start -p 3000",
+    "start": "next start",
     "lint": "next lint"
   },
   "dependencies": {
